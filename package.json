@@ -1,0 +1,57 @@
+{
+  "name": "magpie-yuanbao",
+  "version": "0.1.0",
+  "description": "magpie / OpenCode provider plugin for Tencent Yuanbao (腾讯元宝): Hunyuan and DeepSeek chat with no API key — sign in by WeChat / QQ QR scan (credentials captured automatically), paste the web version's token, or reuse the logged-in desktop client over CDP.",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "src",
+    "scripts",
+    "README.md"
+  ],
+  "keywords": [
+    "magpie",
+    "magpie-plugin",
+    "opencode",
+    "opencode-plugin",
+    "opencode-auth",
+    "provider",
+    "yuanbao",
+    "tencent",
+    "hunyuan"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": "^22.19.0 || >=24.0.0"
+  },
+  "magpie": {
+    "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMwMDVGRkYiLz48Y2lyY2xlIGN4PSIzMiIgY3k9IjMyIiByPSIxOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjUiLz48cGF0aCBkPSJNMjQgMzJsOCA4IDE2LTE2IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PC9zdmc+",
+    "maxConcurrency": 1,
+    "name": "腾讯元宝 TENCENT YUANBAO",
+    "options": {
+      "客户端路径": "",
+      "CDP 端口": 9222,
+      "登录浏览器": "",
+      "扫码超时秒": 300
+    }
+  },
+  "scripts": {
+    "test": "node --test",
+    "probe": "node scripts/probe.mjs",
+    "quota": "node scripts/quota-probe.mjs",
+    "setup-runtime": "node scripts/setup-runtime.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gitcg1997/magpie-yuanbao"
+  },
+  "optionsExample": {
+    "_说明": "客户端路径 = 已打好 CDP 补丁的 yuanbao.exe；留空则只连接 CDP 端口（适合自己手动启动）。CDP 端口默认 9222。登录浏览器留空则自动找 Chrome / Edge；扫码超时秒默认 300。",
+    "客户端路径": "C:\\Users\\Y\\AppData\\Local\\magpie-yuanbao\\runtime\\yuanbao.exe",
+    "CDP 端口": 9222,
+    "登录浏览器": "",
+    "扫码超时秒": 300
+  }
+}
